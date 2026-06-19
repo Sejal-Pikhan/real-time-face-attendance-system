@@ -1,0 +1,17 @@
+{
+  "attendance": {
+    "Abhishek": {
+      "in_time": "09:57:44",
+      "out_time": "10:39:06",
+      "date": "2026-04-25",
+      "last_seen": 1777094232.2626166
+    },
+    "Sejal": {
+      "in_time": "10:10:13",
+      "out_time": null,
+      "date": "2026-04-27",
+      "last_seen": 1777439362.8241892
+    }
+  },
+  "last_updated": "2026-04-29 10:39:43"
+}
