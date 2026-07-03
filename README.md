@@ -21,7 +21,7 @@ Go to: http://127.0.0.1:8080
 
 - **Left Side**: Live webcam feed with face detection
 - **Right Side**: Attendance records in table format
-- **Header**: Rhosigma branding with live stats
+- **Header**: Branding with live stats
 
 ##  How to Use
 
